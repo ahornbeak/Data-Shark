@@ -1,0 +1,5 @@
+{
+  "name": "Data Shark",
+  "description": "An intelligent data migration tool that ingests messy, archaic management reports and outputs clean, structured CSV files ready for import.",
+  "requestFramePermissions": []
+}
